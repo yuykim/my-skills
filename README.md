@@ -21,7 +21,21 @@ python sync-agents.py apply
 
 - 2단계 전에 두 설치 폴더에 같은 이름의 실제 폴더가 있으면 지우거나 옮긴다 (sync가 건너뛴다).
 - `paseo`, `paseo-*` 스킬과 Claude 플러그인 스킬(`anthropic-skills:`)은 이 리포에 없다. 각 앱이 설치한다.
-- `superpowers/`는 [obra/superpowers](https://github.com/obra/superpowers)를 가져와 수정한 사본이다. 원본 git 이력은 포함하지 않는다.
+- `superpowers/`는 [obra/superpowers](https://github.com/obra/superpowers)를 가져와 수정한 사본이다. 원본 git 이력은 포함하지 않는다. (원본 이력 백업: `D:\PARA\0. Project\Personal\superpowers.git-backup`)
+
+## 변경 사항 백업 (git)
+
+GitHub private 리포 `yuykim/my-skills`에 백업한다. 스킬이나 agent profile을 바꾼 뒤 이 폴더에서 실행한다 (cmd, PowerShell, Git Bash 모두 동작):
+
+```
+git add .
+git commit -m "변경 내용 요약"
+git push
+```
+
+- agent profile을 Paseo 앱에서 수정했다면 먼저 `python sync-agents.py export`로 md에 반영한 뒤 커밋한다.
+- 리포 안에 또 다른 `.git` 폴더를 두지 않는다. 외부 리포에서 가져온 스킬은 `.git`을 지우고 일반 파일로 넣는다. 그대로 두면 내용 없이 링크로만 커밋되어 백업에서 빠진다.
+- API key, 토큰 같은 비밀값은 커밋하지 않는다.
 
 ## 구조
 
