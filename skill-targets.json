@@ -1,0 +1,23 @@
+{
+  "_comment": "스킬별 연결 대상. both | claude | codex | none. 여기에 없는 스킬은 default를 따른다. codex = ~/.agents/skills",
+  "default": "both",
+  "skills": {
+    "docs": "none",
+    "morning": "none",
+    "import-memory": "none",
+    "google-workspace": "none",
+
+    "docx": "codex",
+    "pdf": "codex",
+    "pptx": "codex",
+    "xlsx": "codex",
+    "skill-creator": "codex",
+
+    "imagegen": "codex",
+    "openai-docs": "codex",
+    "plugin-creator": "codex",
+    "skill-installer": "codex",
+
+    "computer-use": "codex"
+  }
+}
